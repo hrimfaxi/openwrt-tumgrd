@@ -28,7 +28,7 @@ find . -type f \( -name "*tumgrd*.ipk" -o -name "*tumgrd*.apk" \)
 
 ## 安装包内容
 
-- `/usr/bin/tumgrd` - 流量管理守护进程
+- `/usr/sbin/tumgrd` - 流量管理守护进程
 - `/usr/bin/tumgr` - 客户端工具
 - `/etc/config/tumgrd` - UCI配置文件
 - `/etc/init.d/tumgrd` - init启动脚本
