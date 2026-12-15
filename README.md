@@ -11,7 +11,7 @@ cd package
 git clone https://github.com/hrimfaxi/openwrt-tumgrd.git tumgrd
 cd ..
 ./scripts/feeds update -a
-./scripts/feeds install libubox libubus libuci libsqlite3
+./scripts/feeds install libubox libubus libsqlite3
 make menuconfig # 进入menuconfig选中tumgrd (Network -> tumgrd)
 make package/tumgrd/compile V=s
 
@@ -23,7 +23,6 @@ find . -type f \( -name "*tumgrd*.ipk" -o -name "*tumgrd*.apk" \)
 
 - libubox
 - libubus
-- libuci
 - libsqlite3
 
 ## 安装包内容
